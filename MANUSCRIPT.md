@@ -278,7 +278,7 @@ For a strictly convex QP with affine parameter-dependent linear objective and co
 
 ## 12. Reproducible checks and open questions
 
-The accompanying scripts use synthetic systems. The nonlinear chain uses objective xᵀHx/2+γΣ_i(exp(x_i)−1−x_i)−pᵀx, with H=I+cL_path. At p=0, G=(H+γI)^(-1). For repeated terminal direction e_j, the first three jets are v_1=Ge_j, v_2=−γG(v_1²), v_3=−γG(v_1³+3v_1v_2), with componentwise products. The partition recursion evaluates orders through six. For a single constraint x_s≥0, the binding branch replaces G with G_B=G−G_:s G_s:/G_ss. At a common zero-multiplier interface the local jet jumps decay away from s. This example does not validate general robot contact.
+The accompanying scripts use synthetic systems. See [RESULTS.md](RESULTS.md) for numerical tables and the analytic binary-tree example separating uniform Euclidean conditioning from row summability. The nonlinear chain uses objective xᵀHx/2+γΣ_i(exp(x_i)−1−x_i)−pᵀx, with H=I+cL_path. At p=0, G=(H+γI)^(-1). For repeated terminal direction e_j, the first three jets are v_1=Ge_j, v_2=−γG(v_1²), v_3=−γG(v_1³+3v_1v_2), with componentwise products. The partition recursion evaluates orders through six. For a single constraint x_s≥0, the binding branch replaces G with G_B=G−G_:s G_s:/G_ss. At a common zero-multiplier interface the local jet jumps decay away from s. This example does not validate general robot contact.
 
 A complete binary tree with K=μI−A_tree, μ=2.85>2√2, provides a uniformly conditioned finite-range example. Its inverse row sum grows with depth, while the fixed-terminal Euclidean bound remains applicable. This illustrates why pointwise and row-sum locality must be distinguished.
 
