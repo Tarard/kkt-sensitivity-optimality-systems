@@ -2,7 +2,7 @@
 
 An open research draft on **KKT systems, higher-order sensitivity analysis, Steiner-tree locality, nonsmooth optimality maps, and optimal control**.
 
-[Read the mathematical manuscript](MANUSCRIPT.md) | [Reproduce the experiments](experiments/README.md)
+[Read the mathematical manuscript](MANUSCRIPT.md) | [Numerical results and separating example](RESULTS.md) | [Reproduce the experiments](experiments/README.md)
 
 ## Central questions
 
