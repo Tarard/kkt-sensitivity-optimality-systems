@@ -1,0 +1,15 @@
+# Empirical common state-command coverage (2026-12-23)
+Data: NAD OMX motor_condition subset. Same 40 condition records from author splits, 8 training trajectories per condition×payload and 8 held-out trajectories total (validation/test). 332 nonoverlapping 30-step (~0.51 s) query windows (correlated within run). Query features: four joint positions and velocities at the start; four commanded joint targets at steps 0,10,20,30 (not future measured states). For each query, within same payload, find nearest window separately in each distinct training trajectory by scaled L-infinity distance. A match meets ALL absolute tolerances q (deg), velocity (deg/s), sampled planned target (deg). For two-mode coverage require ≥3 distinct training trajectories in each of normal and restricted modes. Report also relaxed coverage (at least 1 each). This is an empirical support check, not a proof of feasibility or a probability guarantee. Original restriction is rubber-band mechanical resistance rather than verified motor damage. Dynamics/contacts not fully observed.
+
+| q/target tol (deg), velocity (deg/s) | full joint, >=1 each | full joint, >=3 each | joint 3 only, >=3 each |
+|--|--:|--:|--:|
+| 1,5 | 0/332 | 0/332 | 57/332 |
+| 2,10 | 4/332 | 0/332 | 180/332 |
+| 5,30 | 121/332 | 46/332 | 228/332 |
+| 10,60 | 246/332 | 188/332 | 256/332 |
+
+At full-joint 5°/30°s tolerance only 2 of 46 jointly supported queries had an endpoint target displacement >5° from current joint 3. Empty payload contributed zero jointly covered windows. At tolerance 2°/10°s, joint3-only representation apparently yields 180 jointly supported queries, but ignores the other joint states and commands; full-joint coverage is zero. This cannot justify dropping the interactions. At full-joint 5°/30°s, 29 queries had every matched endpoint within 2° of its own target, but 2 held-out observed endpoints violated 2°, so not a certificate. No claim about counterfactual unseen actions or arbitrary active constraints.
+
+Conclusion: Existing retrospective NAD teleoperation data can support local prediction/diagnosis but not a credible two-mode robust reachability comparison over meaningful motion. An experiment should repeat the same commanded short trajectories from matched starting configurations under nominal and controlled perturbation, vary command displacement/rate/shape, retain independent state/force sensing and log actual applied actuation if possible. Quantify a common feasible action region with statistical uncertainty; use a safety-constrained simulator or appropriate real laboratory procedure for interventions. Distinguish model class assumptions from observed support. Baseline comparison: nominal predictor, robust set estimate, telemetry-conditioned model, and state-history-only comparator. Use held-out entire trajectories/configurations.
+
+Run `python support.py` and `python support_q3only.py` from this directory after running the parent download script. Full window-level results are regenerated locally; see the upstream dataset card for license and metadata.

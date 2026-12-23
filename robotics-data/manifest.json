@@ -1,0 +1,107 @@
+[
+  {
+    "group": "nad",
+    "path": "nad/parquet/franka/test.parquet",
+    "url": "https://huggingface.co/datasets/frankzydou/NAD/resolve/main/parquet/franka/test.parquet",
+    "bytes": 771677,
+    "sha256": "f5971bd598d4262ec6e5d090be6803d5d27bf80bb25a334871576a9da66f192b"
+  },
+  {
+    "group": "nad",
+    "path": "nad/parquet/franka/train.parquet",
+    "url": "https://huggingface.co/datasets/frankzydou/NAD/resolve/main/parquet/franka/train.parquet",
+    "bytes": 4502857,
+    "sha256": "dbfe85ed3bf306db4dbbaf7f7b1e25f7adc5221017387533a99b4b363a1f9902"
+  },
+  {
+    "group": "nad",
+    "path": "nad/parquet/omx/test.parquet",
+    "url": "https://huggingface.co/datasets/frankzydou/NAD/resolve/main/parquet/omx/test.parquet",
+    "bytes": 1076741,
+    "sha256": "80df8e466d98aac21b8f53a6ed2e62dd5557f032c0383e70c85dd6416cc123bf"
+  },
+  {
+    "group": "nad",
+    "path": "nad/parquet/omx/train.parquet",
+    "url": "https://huggingface.co/datasets/frankzydou/NAD/resolve/main/parquet/omx/train.parquet",
+    "bytes": 7207583,
+    "sha256": "34b6a21719f104de663aafce04f2e5a0dd09780b3f8ad2e6c2c86c0cd6bf1205"
+  },
+  {
+    "group": "nad",
+    "path": "nad/parquet/omx/validation.parquet",
+    "url": "https://huggingface.co/datasets/frankzydou/NAD/resolve/main/parquet/omx/validation.parquet",
+    "bytes": 1051460,
+    "sha256": "9098237afcc0c7e97d910ea6f001f9c537f4f7c88e65060d2b8332b007bc3d56"
+  },
+  {
+    "group": "nad",
+    "path": "nad/parquet/so101/test.parquet",
+    "url": "https://huggingface.co/datasets/frankzydou/NAD/resolve/main/parquet/so101/test.parquet",
+    "bytes": 212160,
+    "sha256": "4d23e05ee711b39cc536b0de9ed0816bd34f8e2264c78848a263d256f5b63495"
+  },
+  {
+    "group": "nad",
+    "path": "nad/parquet/so101/train.parquet",
+    "url": "https://huggingface.co/datasets/frankzydou/NAD/resolve/main/parquet/so101/train.parquet",
+    "bytes": 1180641,
+    "sha256": "b77bb2a58a2bc511edf03024b303256d2e5ee7061f0c097d8d79067bb2ce22cd"
+  },
+  {
+    "group": "nad",
+    "path": "nad/parquet/so101/validation.parquet",
+    "url": "https://huggingface.co/datasets/frankzydou/NAD/resolve/main/parquet/so101/validation.parquet",
+    "bytes": 212145,
+    "sha256": "5ddb102febadf54740524d8ea600c2340a7ea6bee71eec20842bab4f6b4e553e"
+  },
+  {
+    "group": "nist",
+    "path": "nist/half_16_1.csv",
+    "url": "https://www.nist.gov/document/ur5testresulthalfspeedpayload16lb1csv",
+    "bytes": 11411094,
+    "sha256": "646d81a7b5943b5cfbeae65cf1ea7cbcaad1044c0ab6d6b9ed039ce18814c156"
+  },
+  {
+    "group": "nist",
+    "path": "nist/half_16_2.csv",
+    "url": "https://www.nist.gov/document/ur5testresulthalfspeedpayload16lb2csv",
+    "bytes": 10670538,
+    "sha256": "e7901db7d6af42867eb6703a8af91fd9c6d1e0976caee509842996127663b7db"
+  },
+  {
+    "group": "nist",
+    "path": "nist/half_16_3.csv",
+    "url": "https://www.nist.gov/document/ur5testresulthalfspeedpayload16lb3csv",
+    "bytes": 15117359,
+    "sha256": "ff6d0480cce23b412890b9b1f36ad960de5108349214b95a7a864b603bd2fcfe"
+  },
+  {
+    "group": "nist",
+    "path": "nist/half_45_1.csv",
+    "url": "https://www.nist.gov/document/ur5testresulthalfspeedpayload45lb1csv",
+    "bytes": 14791864,
+    "sha256": "d62b0e8af1960dcbb7dd8cfd4b15b92dd371da12b0156b535335d369fd92b017"
+  },
+  {
+    "group": "nist",
+    "path": "nist/half_45_2.csv",
+    "url": "https://www.nist.gov/document/ur5testresulthalfspeedpayload45lb2csv",
+    "bytes": 14373302,
+    "sha256": "d67fca1266ab465f2edaab7df4c08f0ce4121a6b1d3c0df17d24ad9fe6e78b0e"
+  },
+  {
+    "group": "nist",
+    "path": "nist/half_45_3.csv",
+    "url": "https://www.nist.gov/document/ur5testresulthalfspeedpayload45lb3csv",
+    "bytes": 14357748,
+    "sha256": "41e84c0ffcda0c7b9e6c961d774cbf88fd643b45ec2b59eeb703780239c1f70c"
+  },
+  {
+    "group": "nist",
+    "path": "nist/header.xlsx",
+    "url": "https://www.nist.gov/document/ur5testresultheaderxlsx",
+    "bytes": 14915,
+    "sha256": "5e2ccc1ccf58bb91469b9260dafaddef05257a5f2c24dcc511e88a3d72721e52"
+  }
+]

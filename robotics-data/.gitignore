@@ -1,0 +1,7 @@
+/nad/parquet/
+/nad/*.csv
+/nad/*.png
+/nist/*.csv
+/nist/*.npy
+/nist/header.xlsx
+__pycache__/
