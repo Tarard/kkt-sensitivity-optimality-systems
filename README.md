@@ -2,6 +2,8 @@
 
 **One goal: a better KKT.**
 
+[Long-term research goal and roadmap](RESEARCH_GOAL.md) · [Research agent instructions](AGENTS.md)
+
 Karush–Kuhn–Tucker (KKT) conditions are central to constrained optimization. Yet they can be difficult to apply when regularity fails, the solution is nonsmooth, constraints change, or a large system exceeds available computational resources.
 
 This project asks a fundamental question: **Can we develop a more general, simpler, and more useful formulation of optimality?**
